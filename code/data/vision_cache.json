@@ -1,0 +1,716 @@
+{
+  "e20e1b6cebe3d0e19d5e0bf0d9ca9f71": {
+    "issue_type": "dent",
+    "object_part": "rear bumper",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dent on the rear bumper."
+  },
+  "195b147ef138487b17b276bb32b6a98f": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "6e4717ba06e4d62168e532c7299e02af": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "56641f85ef3032be2efefee3efc5ff1c": {
+    "issue_type": "crack",
+    "object_part": "windshield",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "A small stone hit the windshield and now there is a crack spreading from that spot."
+  },
+  "074b88d999878894cec8ae0b6d15b4bc": {
+    "issue_type": "crack",
+    "object_part": "windshield",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "A small stone hit the windshield and now there is a crack spreading from that spot."
+  },
+  "38dc251032d5dbcf949bdeb90dd9eea1": {
+    "issue_type": "side_mirror_not_sitting_correctly anymore",
+    "object_part": "side_mirror",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The side mirror is not sitting correctly anymore, indicating a potential issue with its alignment or attachment."
+  },
+  "a4fa5dec50811b6941cd6d50bbc3a753": {
+    "issue_type": "none",
+    "object_part": "back bumper",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The back bumper appears to have some visible damage, but it does not appear to be severe enough to be classified as high severity."
+  },
+  "6ff0dc78615c1a6c088b172c0b2739ed": {
+    "issue_type": "none",
+    "object_part": "back bumper",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The back bumper appears to have some visible damage, but it does not appear to be severe enough to be classified as high severity."
+  },
+  "84d24382925dc515e91b42fb7d25d6c0": {
+    "issue_type": "crack",
+    "object_part": "headlight",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The headlight shows a visible crack, indicating potential damage."
+  },
+  "7f46d09c4891034357f732fc76a8de01": {
+    "issue_type": "dent",
+    "object_part": "door_panel",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dent on the door panel, which is a visible and clear indication of damage."
+  },
+  "c09511950e4072e463fee339216327ee": {
+    "issue_type": "dent",
+    "object_part": "door_panel",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dent on the door panel, which is a visible and clear indication of damage."
+  },
+  "0cf5cca187c1d8335f0f286208f5ad3a": {
+    "issue_type": "scratch",
+    "object_part": "hood",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a scratch on the hood of the car."
+  },
+  "1070a5049132bb47f9fc7f11a2393d05": {
+    "issue_type": "crack",
+    "object_part": "screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a crack on the screen of the laptop."
+  },
+  "70022f8951ac67fdeefbae6c38ad85ca": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "5b11cfbbc84d4a8b4b1d2facbe9cbf0a": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "84934c8fbd7ad38bad21ff0cab6d60c9": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "665a5ddd1e51266a47dd31a708c3920c": {
+    "issue_type": "dent",
+    "object_part": "outer_corner",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dent on the corner of the laptop."
+  },
+  "0a27fc70fb34e958de4d98c55eeaa3f2": {
+    "issue_type": "dent",
+    "object_part": "outer_corner",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dent on the corner of the laptop."
+  },
+  "f5de6950d9becdf72a4475e77d671127": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "8ae871fb676ec1b1cd62d26524dd2b29": {
+    "issue_type": "crack",
+    "object_part": "trackpad",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The trackpad has a visible crack on the front area, which is consistent with the user's claim that it stoppeded working properly."
+  },
+  "498b500113f72c54f153fa907c326c8d": {
+    "issue_type": "crushed_packaging",
+    "object_part": "corner",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The corner of the package shows signs of crushing, indicating the package was subjected to significant force, which is a medium level of damage."
+  },
+  "b8243ee1bc7c37a9c865b9f4d406dc95": {
+    "issue_type": "torn_packaging",
+    "object_part": "package",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The package is visibly torn and opened, indicating a medium level of damage."
+  },
+  "89962806f344c2ab31e2fe3dc1e5852b": {
+    "issue_type": "torn_packaging",
+    "object_part": "package",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The package is visibly torn and opened, indicating a medium level of damage."
+  },
+  "a016241a08f96d5674116c44b649d304": {
+    "issue_type": "cracked",
+    "object_part": "package",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "Image 1: Package with visible cracks on the surface.",
+      "Image 2: Close-up of the package showing the cracks.",
+      "Image 3: Package with a broken part that looks like a crack."
+    ],
+    "explanation": "The package surface shows visible cracks, indicating potential damage."
+  },
+  "6c9bdbeb8a79ad9dff3394676cb7eab9": {
+    "issue_type": "missing_part",
+    "object_part": "item order",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The item order was not inside the box."
+  },
+  "053b1bb6444ef7ab3d582c2fc87d15a8": {
+    "issue_type": "missing_part",
+    "object_part": "item order",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The item order was not inside the box."
+  },
+  "8515fb2394db1c8ff12ef22710f9246f": {
+    "issue_type": "crusheded",
+    "object_part": "outside box",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a crushed box, indicating the damage is medium in severity."
+  },
+  "8b5f011162c59166c8eb6226c517fcda": {
+    "issue_type": "torn-open",
+    "object_part": "seal_area",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The images show a torn-open seal area, indicating the package was opened and the contents were exposed to the elements."
+  },
+  "9fd3b1e9f0ea562e62f4772deb5c55e7": {
+    "issue_type": "torn-open",
+    "object_part": "seal_area",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The images show a torn-open seal area, indicating the package was opened and the contents were exposed to the elements."
+  },
+  "4e18ccd55337817ebf14842686e57d20": {
+    "issue_type": "none",
+    "object_part": "front bumper and left headlight",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The images show no visible damage to the front bumper and left headlight."
+  },
+  "2fe7b8994bd47101ac7fc0181d565153": {
+    "issue_type": "none",
+    "object_part": "front bumper and left headlight",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The images show no visible damage to the front bumper and left headlight."
+  },
+  "5e422e46cc9b569c17bf6a15732a25a1": {
+    "issue_type": "none",
+    "object_part": "front bumper and left headlight",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The images show no visible damage to the front bumper and left headlight."
+  },
+  "adb33d91fee98800bde06e26fa5cb4ae": {
+    "issue_type": "dent",
+    "object_part": "door panel",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a deep dent on the door panel, which is a visible and clear indication of damage."
+  },
+  "214983bf6eaf4ac797042219e53fe83a": {
+    "issue_type": "glass_shatter",
+    "object_part": "front glass",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "A stone hit the front glass while driving, and it looks shattered from the user's side."
+  },
+  "42038eb353123e3354c1e2f87b77513a": {
+    "issue_type": "glass_shatter",
+    "object_part": "front glass",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "A stone hit the front glass while driving, and it looks shattered from the user's side."
+  },
+  "32ba5aea254f7c1d69b583a4a9539207": {
+    "issue_type": "broken_part",
+    "object_part": "side mirror",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The side mirror is missing or broken, indicating a medium severity issue."
+  },
+  "4fb431e19539e946753117b7e79102fb": {
+    "issue_type": "broken_part",
+    "object_part": "side mirror",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The side mirror is missing or broken, indicating a medium severity issue."
+  },
+  "2c6a113b70bf5f67c07463aab6d8bbb4": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "b1584979c2cb146fff5e22b103324017": {
+    "issue_type": "dent",
+    "object_part": "rear bumper",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The rear bumper shows a noticeable dent, indicating a medium level of damage."
+  },
+  "c0270356bda1b6c665e71a69125de621": {
+    "issue_type": "dent",
+    "object_part": "rear bumper",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The rear bumper shows a noticeable dent, indicating a medium level of damage."
+  },
+  "ac41df1c693aefd784fa2268d4688d44": {
+    "issue_type": "none",
+    "object_part": "headlight",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The headlight appears to be intact with no visible damage in the images."
+  },
+  "89adedeafad573c957e054dc0377a055": {
+    "issue_type": "none",
+    "object_part": "headlight",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The headlight appears to be intact with no visible damage in the images."
+  },
+  "8aaa5cf7ad15300b8bbafcc886a43f49": {
+    "issue_type": "dent",
+    "object_part": "door",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dented door, indicating a medium level of damage."
+  },
+  "29c2d811494c3c2133b78467585df27b": {
+    "issue_type": "dent",
+    "object_part": "door",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dented door, indicating a medium level of damage."
+  },
+  "2fd0a45b5efb1bacc8235a0a75f995d2": {
+    "issue_type": "dent",
+    "object_part": "door",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a dented door, indicating a medium level of damage."
+  },
+  "fe4b48b2e06760bede04b9102f518429": {
+    "issue_type": "crack",
+    "object_part": "taillight",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The crack in the taillight is visible and consistent with the claim."
+  },
+  "66f631a449eefb42d465204b29585426": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "5dd8aa6402b69c5c4af7dda74fedfa0e": {
+    "issue_type": "crack",
+    "object_part": "screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a crack in the screen of the laptop."
+  },
+  "56773150940229f7539433e919b3c120": {
+    "issue_type": "crack",
+    "object_part": "screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a crack in the screen of the laptop."
+  },
+  "a45fbb201042fe1e000e69194fa4a612": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "b3153a36415a6cf7e322020158549c46": {
+    "issue_type": "broken_part",
+    "object_part": "hinge and screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The hinge and screen are visibly broken and cracked, indicating medium severity damage."
+  },
+  "ed94406d8464b2d9b12e12934c16fed5": {
+    "issue_type": "broken_part",
+    "object_part": "hinge and screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The hinge and screen are visibly broken and cracked, indicating medium severity damage."
+  },
+  "dc087cd017d844b2da0c77fbb8694e77": {
+    "issue_type": "broken_part",
+    "object_part": "hinge and screen",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The hinge and screen are visibly broken and cracked, indicating medium severity damage."
+  },
+  "dd30156233cb0af6da7a72264264e8f6": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "5a1622d281b4ab75f912e905891d6d94": {
+    "issue_type": "missing_part",
+    "object_part": "keyboard",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The user claim states that 'some keycaps came off', but the images show that the keycaps are missing. Therefore, the issue type should be 'missing_part' instead of 'broken_part'."
+  },
+  "d073771bbbf6685b8f547fc978c79e3c": {
+    "issue_type": "missing_part",
+    "object_part": "keyboard",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The user claim states that 'some keycaps came off', but the images show that the keycaps are missing. Therefore, the issue type should be 'missing_part' instead of 'broken_part'."
+  },
+  "c5d1096daa9b680a68fc421938b3404b": {
+    "issue_type": "crack",
+    "object_part": "outer body",
+    "severity": "low",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The image shows a crack on the outer body near the side edge."
+  },
+  "8753451ae38239ba84278463f4800c4a": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "78b8f05b9e521bd0370013d76126d0d8": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "e5f15d8b1d4b34d410a77e3f71c7c1a4": {
+    "issue_type": "broken_part",
+    "object_part": "hinge",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The hinge looks broken and does not sit properly in the image."
+  },
+  "a6e8b943455daf94e6f21678639bc810": {
+    "issue_type": "crushed_packaging",
+    "object_part": "corner",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The corner of the package shows signs of crushing, indicating the package was subjected to significant force, which is a medium severity issue."
+  },
+  "09aa16e750ae092d74c6940daef216b4": {
+    "issue_type": "crushed_packaging",
+    "object_part": "corner",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The corner of the package shows signs of crushing, indicating the package was subjected to significant force, which is a medium severity issue."
+  },
+  "4f9a150eb2fd0cb53a2ba6db8e24ebaf": {
+    "issue_type": "torn_packaging",
+    "object_part": "seal",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The package is torn open, indicating the seal was compromised."
+  },
+  "b9dc576e4da6ec6f68a62a3f7ec10207": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "0576ddbdfa2ac93b1f2436eb3545fa53": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "a556d2658f402f6e63ee4f92f620b376": {
+    "issue_type": "crack",
+    "object_part": "window",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [
+      "clear",
+      "focused"
+    ],
+    "supporting_images": [
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "explanation": "The crack in the window is visible and appears to be medium in severity."
+  },
+  "3c39f789ff8f516cfdd19b417c44617e": {
+    "issue_type": "missing_part",
+    "object_part": "product inside the package",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The product inside the package is missing from the image."
+  },
+  "e3a210f2e8b406d780ff5191daa7dfb0": {
+    "issue_type": "missing_part",
+    "object_part": "product inside the package",
+    "severity": "medium",
+    "valid_image": true,
+    "quality_flags": [],
+    "supporting_images": [],
+    "explanation": "The product inside the package is missing from the image."
+  }
+}

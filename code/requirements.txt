@@ -1,0 +1,7 @@
+pandas
+pillow
+openai
+pydantic
+python-dotenv
+tqdm
+mlx-vlm
